@@ -1,7 +1,5 @@
 <div align="center">
   
-$\color{#020421}{\text{⋆}}$ $\color{#020259}{\text{⋆}}$ $\color{#1923b0}{\text{⋆}}$ $\color{#662fde}{\text{⋆}}$ $\color{#a662f5}{\text{⋆}}$ $\color{#e491ff}{\text{⋆}}$ $\color{#ffb5fe}{\text{⋆}}$ $\color{#ffc4f5}{\text{⋆}}$ $\color{#ffdbf9}{\text{⋆}}$ $\color{#f5edff}{\text{⋆}}$ $\color{#fffdfa}{\text{⋆}}$
-  
 <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled528_20261211145218.png" width="530">
 
   
@@ -21,7 +19,7 @@ $\color{#020421}{\text{⋆}}$ $\color{#020259}{\text{⋆}}$ $\color{#1923b0}{\te
 <a href="https://docs.google.com/document/d/128Gfc7OvilIB2nfTf7DID2lDtbESa8Jeov0n1Tf923k/edit?tab=t.0#heading=h.fci4ztzi8x9s"> 
 <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled531_20261211124154.png" width="120"></a>
 
-ㅤ
+$\color{#020421}{\text{⋆}}$ $\color{#020259}{\text{⋆}}$ $\color{#1923b0}{\text{⋆}}$ $\color{#662fde}{\text{⋆}}$ $\color{#a662f5}{\text{⋆}}$ $\color{#e491ff}{\text{⋆}}$ $\color{#ffb5fe}{\text{⋆}}$ $\color{#ffc4f5}{\text{⋆}}$ $\color{#ffdbf9}{\text{⋆}}$ $\color{#f5edff}{\text{⋆}}$ $\color{#fffdfa}{\text{⋆}}$ㅤ
 
 <details closed>
 <summary>ㅤ<img src="https://file.garden/aeWblX8drAn4J6VK/Untitled532_20261211113730.png" width="150"><img src="https://file.garden/aeWblX8drAn4J6VK/Untitled529_20261211111950.png" width="84"> . <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Emilys+Candy&duration=1&pause=100000&color=F2EFFF&background=4F38FF00&center=true&vCenter=true&width=47&height=36&lines=%E0%BD%BB%E0%BD%B4%DB%AA%DB%AA%E2%99%A1." alt="Typing SVG" /></a> </summary>
