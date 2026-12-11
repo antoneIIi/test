@@ -1,5 +1,7 @@
 <div align="center">
   
+$\color{#020421}{\text{⋆}}$ $\color{#020259}{\text{⋆}}$ $\color{#1923b0}{\text{⋆}}$ $\color{#662fde}{\text{⋆}}$ $\color{#a662f5}{\text{⋆}}$ $\color{#e491ff}{\text{⋆}}$ $\color{#ffb5fe}{\text{⋆}}$ $\color{#ffc4f5}{\text{⋆}}$ $\color{#ffdbf9}{\text{⋆}}$ $\color{#f5edff}{\text{⋆}}$ $\color{#fffdfa}{\text{⋆}}$
+  
 <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled528_20261211145218.png" width="530">
 
   
