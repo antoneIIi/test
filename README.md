@@ -18,7 +18,7 @@
 <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled531_20261211111800.png" width="120"></a> <img src="https://file.garden/aeWblX8drAn4J6VK/Sis78.gif" width="49">
 <a href="https://docs.google.com/document/d/128Gfc7OvilIB2nfTf7DID2lDtbESa8Jeov0n1Tf923k/edit?tab=t.0#heading=h.fci4ztzi8x9s"> 
 <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled531_20261211124154.png" width="120"></a>
-
+ 
 $\color{#020421}{\text{⋆}}$ $\color{#020259}{\text{⋆}}$ $\color{#1923b0}{\text{⋆}}$ $\color{#662fde}{\text{⋆}}$ $\color{#a662f5}{\text{⋆}}$ $\color{#e491ff}{\text{⋆}}$ $\color{#ffb5fe}{\text{⋆}}$ $\color{#ffc4f5}{\text{⋆}}$ $\color{#ffdbf9}{\text{⋆}}$ $\color{#f5edff}{\text{⋆}}$ $\color{#fffdfa}{\text{⋆}}$ㅤ
 
 <details closed>
