@@ -18,6 +18,8 @@
 <table width="85%" height="200" align="center" border="1" bordercolor="#343943">
 <tr>
 <td align="center" valign="top">
+  
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Sunshiney&size=23&duration=1&pause=100000&color=F2EFFF&background=4F38FF00&center=true&vCenter=true&width=47&height=36&lines=Thank" alt="Typing SVG" /></a> [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Sunshiney&size=23&duration=1&pause=100000&color=DBBBFF&background=4F38FF00&center=true&vCenter=true&width=47&height=36&lines=you)](https://git.io/typing-svg)<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Sunshiney&size=23&duration=1&pause=100000&color=736FFF&background=4F38FF00&center=true&vCenter=true&width=36&height=36&lines=all" alt="Typing SVG" /></a>
 
 </td>
 </tr>
