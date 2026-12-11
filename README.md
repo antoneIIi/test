@@ -9,3 +9,20 @@
 <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled531_20261211111608.png" width="170"></a> 
 <a href="https://decomytree.net/t/PBpyq9"> 
 <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled531_20261211111800.png" width="170"></a>
+
+<details closed>
+<summary>ㅤ<img src="https://file.garden/aeWblX8drAn4J6VK/Untitled532_20261211113730.png" width="150"><img src="https://file.garden/aeWblX8drAn4J6VK/Untitled529_20261211111950.png" width="84"> . <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Emilys+Candy&duration=1&pause=100000&color=F2EFFF&background=4F38FF00&center=true&vCenter=true&width=47&height=36&lines=%E0%BD%BB%E0%BD%B4%DB%AA%DB%AA%E2%99%A1." alt="Typing SVG" /></a> </summary>
+
+<center>
+
+<table width="85%" height="200" align="center" border="1" bordercolor="#343943">
+<tr>
+<td align="center" valign="top">
+
+</td>
+</tr>
+</table>
+
+</center>
+
+</details>
