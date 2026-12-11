@@ -18,7 +18,7 @@
 <table width="85%" height="340" align="center" border="1" bordercolor="#343943">
 <tr>
 <td align="center" valign="top">
-<img src="https://file.garden/aeWblX8drAn4J6VK/Untitled532_20261211114239.png" width="270">
+<img src="https://file.garden/aeWblX8drAn4J6VK/Untitled532_20261211114239.png" width="270"><img src="https://file.garden/aeWblX8drAn4J6VK/Untitled533_20261211123240.png" width="230">
   
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Sunshiney&size=29&duration=1&pause=100000&color=F2EFFF&background=4F38FF00&center=true&vCenter=true&width=60&height=36&lines=Thank" alt="Typing SVG" /></a> [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Sunshiney&size=29&duration=1&pause=100000&color=DBBBFF&background=4F38FF00&center=true&vCenter=true&width=47&height=36&lines=you)](https://git.io/typing-svg)<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Sunshiney&size=29&duration=1&pause=100000&color=736FFF&background=4F38FF00&center=true&vCenter=true&width=36&height=36&lines=all" alt="Typing SVG" /></a>[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Sunshiney&size=23&duration=1&pause=100000&color=2A56E8&background=0301F600&vCenter=true&width=50&height=20&lines=%E2%99%A1)](https://git.io/typing-svg)
 
