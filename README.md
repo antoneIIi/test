@@ -1,18 +1,18 @@
 <div align="center">
   
-<img src="https://file.garden/aeWblX8drAn4J6VK/ezgione92.gif" width="420">
+<img src="https://file.garden/aeWblX8drAn4J6VK/Untitled528_20261211145218.png" width="510">
   
 <img src="https://file.garden/aeWblX8drAn4J6VK/onesita1.gif" width="535">
 
 <img src="https://file.garden/aeWblX8drAn4J6VK/Lumi2.gif" width="134">ㅤ<img src="https://file.garden/aeWblX8drAn4J6VK/Eieo02.gif" width="48">ㅤ [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Sunshiney&size=23&duration=1&pause=100000&color=034FFF&center=true&vCenter=true&width=33&height=36&lines=She)](https://git.io/typing-svg)ㅤ[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Sunshiney&size=26&duration=1&pause=100000&color=A182FFFF&background=4F38FF00&center=true&vCenter=true&width=10&height=36&lines=%E2%8B%86)](https://git.io/typing-svg)[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Sunshiney&size=23&duration=1&pause=100000&color=F6BCFF&center=true&vCenter=true&width=60&height=36&lines=They)](https://git.io/typing-svg)[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Sunshiney&size=26&duration=1&pause=100000&color=FBD9FF&background=4F38FF00&center=true&vCenter=true&width=10&height=36&lines=%E2%8B%86)](https://git.io/typing-svg)[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Sunshiney&size=23&duration=1&pause=100000&color=FFE9FBFF&center=true&vCenter=true&width=69&height=36&lines=Abyss)](https://git.io/typing-svg)
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Sunshiney&size=23&duration=1&pause=100000&color=EDFBFF&background=0301F600&vCenter=true&width=130&height=23&lines=In+love+with+my)](https://git.io/typing-svg)[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Sunshiney&size=23&duration=1&pause=100000&color=EE3687&background=0301F600&vCenter=true&width=50&height=23&lines=Three)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Sunshiney&size=23&duration=1&pause=100000&color=EDFBFF&background=0301F600&vCenter=true&width=130&height=23&lines=In+love+with+my)](https://git.io/typing-svg)<a href="https://github.com/L1tCigarett3"><img src="https://readme-typing-svg.herokuapp.com?font=Sunshiney&size=23&duration=1&pause=100000&color=D30A41&background=0301F600&vCenter=true&width=50&height=23&lines=Three" alt="Typing SVG" /></a>
 
 <a href="https://doublenurse.atabook.org">
 <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled531_20261211111608.png" width="120"></a> <img src="https://file.garden/aeWblX8drAn4J6VK/Sis78.gif" width="49">
 <a href="https://decomytree.net/t/PBpyq9"> 
 <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled531_20261211111800.png" width="120"></a> <img src="https://file.garden/aeWblX8drAn4J6VK/Sis78.gif" width="49">
-<a href="https://decomytree.net/t/PBpyq9"> 
+<a href="https://docs.google.com/document/d/128Gfc7OvilIB2nfTf7DID2lDtbESa8Jeov0n1Tf923k/edit?tab=t.0#heading=h.fci4ztzi8x9s"> 
 <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled531_20261211124154.png" width="120"></a>
 
 <details closed>
@@ -27,7 +27,7 @@
   
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Sunshiney&size=29&duration=1&pause=100000&color=F2EFFF&background=4F38FF00&center=true&vCenter=true&width=60&height=36&lines=Thank" alt="Typing SVG" /></a> [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Sunshiney&size=29&duration=1&pause=100000&color=DBBBFF&background=4F38FF00&center=true&vCenter=true&width=47&height=36&lines=you)](https://git.io/typing-svg)<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Sunshiney&size=29&duration=1&pause=100000&color=736FFF&background=4F38FF00&center=true&vCenter=true&width=36&height=36&lines=all" alt="Typing SVG" /></a>[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Sunshiney&size=23&duration=1&pause=100000&color=2A56E8&background=0301F600&vCenter=true&width=20&height=20&lines=%E2%99%A1)](https://git.io/typing-svg)<img src="https://file.garden/aeWblX8drAn4J6VK/Untitled531_20261211124301.png" width="146">
 
-[pt-friendships tyy family<3](https://github.com/pt-friendships)ㅤ[ponytowns-rewards](https://github.com/ponytowns-rewards)ㅤ[pt-hall-of-fans](https://github.com/pt-hall-of-fans)ㅤ[music-town](https://github.com/music-town)ㅤ[the-tempist](https://github.com/THE-TEMPIST)ㅤ[pt-everypony](https://github.com/pt-everypony)ㅤ[pt-ship-nominations onethree](https://github.com/pt-ship-nominations)ㅤ[ship-town as yurist1c](https://github.com/ship-town)ㅤ[pt-nominations](https://github.com/pony-town-nominations)ㅤ[pt-of-christmas](https://github.com/PT-OF-CHRISTMAS)ㅤ[pt-fandom](https://github.com/pt-fandom)ㅤ[bunny-town](https://github.com/Bunny-town)
+[pt-friendships](https://github.com/pt-friendships) 𝘁𝘆𝘆𝘆𝘆 𝗳𝗮𝗺𝗶𝗹𝘆 $\color{red}{\text{♡}}$ㅤ[ponytowns-rewards](https://github.com/ponytowns-rewards)ㅤ[pt-hall-of-fans](https://github.com/pt-hall-of-fans)ㅤ[music-town](https://github.com/music-town)ㅤ[the-tempist](https://github.com/THE-TEMPIST)ㅤ[pt-everypony](https://github.com/pt-everypony)ㅤ[pt-ship-nominations onethree](https://github.com/pt-ship-nominations)ㅤ[ship-town as yurist1c](https://github.com/ship-town)ㅤ[pt-nominations](https://github.com/pony-town-nominations)ㅤ[pt-of-christmas](https://github.com/PT-OF-CHRISTMAS)ㅤ[pt-fandom](https://github.com/pt-fandom)ㅤ[bunny-town](https://github.com/Bunny-town)
 
 </td>
 </tr>
