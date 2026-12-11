@@ -1,6 +1,6 @@
 <div align="center">
   
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Sunshiney&size=23&duration=1&pause=100000&color=FFFFFF39&background=0301F600&vCenter=true&width=900&height=36&lines=%40antoneIIi+HIZO+ESTO+SIGANLO+A+EL+NO+A+ETHEREAL+ME+LO+ROB%C3%93)](https://git.io/typing-svg)
+<img src="https://file.garden/aeWblX8drAn4J6VK/ezgione92.gif" width="420">
   
 <img src="https://file.garden/aeWblX8drAn4J6VK/onesita1.gif" width="535">
 
